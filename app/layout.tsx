@@ -19,17 +19,19 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://theaera.in"),
   title: {
-    default: "Aera TechLabs — Engineering Intelligent Systems",
-    template: "%s | Aera TechLabs",
+    default: "Aera | Aera TechLabs — Engineering Intelligent Systems",
+    template: "%s | Aera",
   },
   description:
-    "Aera TechLabs is a technology and innovation company engineering intelligent software, autonomous robotics, bio-mechatronics, and artificial intelligence systems.",
+    "Aera (Aera TechLabs) is a technology and innovation company engineering intelligent software, autonomous robotics, bio-mechatronics, and artificial intelligence systems.",
   keywords: [
+    "Aera",
+    "the Aera",
     "Aera Techlabs",
     "Aera Tech Labs",
     "Aera Systems",
-    "Aera",
     "theaera.in",
+    "theaera",
     "Aeira AI",
     "Aera Respiratory Sensor",
     "Aera LifeGuard",
@@ -42,25 +44,25 @@ export const metadata: Metadata = {
     "Hiba K V",
   ],
   authors: [{ name: "Aera TechLabs", url: "https://theaera.in" }],
-  creator: "Aera TechLabs",
-  publisher: "Aera TechLabs",
+  creator: "Aera",
+  publisher: "Aera",
   alternates: {
     canonical: "https://theaera.in",
   },
   openGraph: {
-    title: "Aera TechLabs — Engineering Intelligent Systems",
+    title: "Aera | Aera TechLabs — Engineering Intelligent Systems",
     description:
-      "Aera TechLabs develops intelligent software, autonomous systems, robotics, and next-generation engineering technologies.",
+      "Aera develops intelligent software, autonomous systems, robotics, and next-generation engineering technologies.",
     url: "https://theaera.in",
-    siteName: "Aera TechLabs",
+    siteName: "Aera",
     locale: "en_US",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Aera TechLabs — Engineering Intelligent Systems",
+    title: "Aera | Aera TechLabs — Engineering Intelligent Systems",
     description:
-      "Aera TechLabs develops intelligent software, autonomous systems, robotics, and next-generation engineering technologies.",
+      "Aera develops intelligent software, autonomous systems, robotics, and next-generation engineering technologies.",
   },
   robots: {
     index: true,
@@ -77,23 +79,39 @@ export const metadata: Metadata = {
 
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  name: "Aera TechLabs",
-  url: "https://theaera.in",
-  logo: "https://theaera.in/favicon.ico",
-  description:
-    "Aera TechLabs develops intelligent software, autonomous systems, robotics and next-generation engineering technologies.",
-  founder: {
-    "@type": "Person",
-    name: "Adithyan V B",
-    jobTitle: "Founder & Chief Systems Innovation Officer",
-  },
-  contactPoint: {
-    "@type": "ContactPoint",
-    email: "aeratl.team@gmail.com",
-    contactType: "Customer Support",
-  },
-  sameAs: ["https://github.com/aeratl"],
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://theaera.in/#organization",
+      name: "Aera",
+      alternateName: ["Aera TechLabs", "Aera Systems", "Aera Tech Labs", "The Aera"],
+      url: "https://theaera.in",
+      logo: "https://theaera.in/favicon.ico",
+      description:
+        "Aera (Aera TechLabs) develops intelligent software, autonomous systems, robotics and next-generation engineering technologies.",
+      founder: {
+        "@type": "Person",
+        name: "Adithyan V B",
+        jobTitle: "Founder & Chief Systems Innovation Officer",
+      },
+      contactPoint: {
+        "@type": "ContactPoint",
+        email: "aeratl.team@gmail.com",
+        contactType: "Customer Support",
+      },
+      sameAs: ["https://github.com/aeratl"],
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://theaera.in/#website",
+      url: "https://theaera.in",
+      name: "Aera",
+      alternateName: "Aera TechLabs",
+      publisher: {
+        "@id": "https://theaera.in/#organization",
+      },
+    },
+  ],
 };
 
 export default function RootLayout({
