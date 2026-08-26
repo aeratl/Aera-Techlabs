@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { SectionLabel } from "../ui/SectionLabel";
-import { Cpu, Bot, Code, Compass, Microchip, Wrench, Layers } from "lucide-react";
+import { Cpu, Bot, Code, Compass, Microchip, Wrench } from "lucide-react";
 
 interface NodeItem {
   id: string;
@@ -11,8 +11,8 @@ interface NodeItem {
   category: string;
   desc: string;
   icon: React.ElementType;
-  x: number; // percentage
-  y: number; // percentage
+  x: number;
+  y: number;
 }
 
 const mapNodes: NodeItem[] = [
@@ -78,22 +78,33 @@ export const ArchitectureMap: React.FC = () => {
   return (
     <section className="relative py-24 px-4 sm:px-6 lg:px-8 bg-black border-t border-zinc-900 overflow-hidden">
       <div className="max-w-7xl mx-auto space-y-12">
-        
+
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4">
           <SectionLabel number="MAP" title="SYSTEM ARCHITECTURE" statusDot />
-          <h2 className="text-4xl sm:text-6xl font-black font-mono tracking-tight text-white uppercase">
+          <motion.h2
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="text-4xl sm:text-6xl font-black font-mono tracking-tight text-white uppercase"
+          >
             TECHNOLOGY <br />
             <span className="text-[#00f0ff] glow-cyan">NETWORK MAP.</span>
-          </h2>
+          </motion.h2>
           <p className="text-zinc-400 font-sans text-sm sm:text-base">
             Hover over peripheral nodes to inspect interconnected telemetry data and system throughput.
           </p>
         </div>
 
         {/* Interactive Node Graph Box */}
-        <div className="relative w-full h-[520px] sm:h-[600px] bg-[#030508] border border-zinc-800 clip-corner-tl-br p-6 box-glow-cyan flex items-center justify-center overflow-hidden">
-          
+        <motion.div
+          initial={{ opacity: 0, scale: 0.95 }}
+          whileInView={{ opacity: 1, scale: 1 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="relative w-full h-[520px] sm:h-[600px] bg-[#030508] border border-zinc-800 clip-corner-tl-br p-6 box-glow-cyan flex items-center justify-center overflow-hidden"
+        >
+
           {/* Background Grid */}
           <div className="absolute inset-0 hud-grid-dense opacity-20 pointer-events-none" />
 
@@ -111,7 +122,7 @@ export const ArchitectureMap: React.FC = () => {
                   strokeWidth={selectedNode.id === node.id ? "2" : "1"}
                   strokeDasharray={selectedNode.id === node.id ? "4 4" : "none"}
                 />
-                
+
                 {/* Pulsing neon blue data beam */}
                 {selectedNode.id === node.id && (
                   <circle r="4" fill="#00f0ff">
@@ -127,7 +138,11 @@ export const ArchitectureMap: React.FC = () => {
           </svg>
 
           {/* CENTRAL NODE: AERA */}
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-20 flex flex-col items-center">
+          <motion.div
+            animate={{ scale: [1, 1.05, 1] }}
+            transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
+            className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-20 flex flex-col items-center"
+          >
             <div className="w-24 h-24 sm:w-32 sm:h-32 rounded-full bg-black border-2 border-[#00f0ff] flex flex-col items-center justify-center text-center p-2 shadow-[0_0_30px_rgba(0,240,255,0.5)] animate-pulse-glow">
               <span className="text-[10px] font-mono text-zinc-500 uppercase tracking-widest">
                 SYSTEM HUB
@@ -139,17 +154,18 @@ export const ArchitectureMap: React.FC = () => {
                 SYNAPSE ONLINE
               </span>
             </div>
-          </div>
+          </motion.div>
 
           {/* PERIPHERAL NODES */}
           {mapNodes.map((node) => {
             const isSelected = selectedNode.id === node.id;
             return (
-              <div
+              <motion.div
                 key={node.id}
                 style={{ left: `${node.x}%`, top: `${node.y}%` }}
                 onMouseEnter={() => setSelectedNode(node)}
                 onClick={() => setSelectedNode(node)}
+                whileHover={{ scale: 1.15 }}
                 className={`absolute -translate-x-1/2 -translate-y-1/2 cursor-pointer z-20 group transition-all duration-300 ${
                   isSelected ? "scale-110" : "opacity-80 hover:opacity-100"
                 }`}
@@ -175,7 +191,7 @@ export const ArchitectureMap: React.FC = () => {
                     {node.name}
                   </span>
                 </div>
-              </div>
+              </motion.div>
             );
           })}
 
@@ -192,7 +208,7 @@ export const ArchitectureMap: React.FC = () => {
             </p>
           </div>
 
-        </div>
+        </motion.div>
 
       </div>
     </section>

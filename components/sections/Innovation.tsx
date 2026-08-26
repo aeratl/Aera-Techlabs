@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { SectionLabel } from "../ui/SectionLabel";
 import { ArrowRight, Bot, Activity, Cpu } from "lucide-react";
 import Link from "next/link";
+import { TiltCard } from "../ui/TiltCard";
 
 const workflowSteps = [
   { step: "01", name: "IDEA", desc: "Formulating physical & computational hypotheses." },
@@ -42,11 +43,11 @@ export const InnovationSection: React.FC = () => {
   return (
     <section className="relative py-24 px-4 sm:px-6 lg:px-8 bg-[#020305] border-t border-zinc-900">
       <div className="max-w-7xl mx-auto space-y-20">
-        
+
         {/* Section Header & Large Statement */}
         <div className="space-y-6">
           <SectionLabel number="03" title="INNOVATION LAB" statusDot />
-          
+
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -70,9 +71,13 @@ export const InnovationSection: React.FC = () => {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
             {workflowSteps.map((ws, i) => (
-              <div
+              <motion.div
                 key={ws.step}
-                className="relative bg-black border border-zinc-800 p-5 clip-corner-tl-br space-y-3 group hover:border-[#00f0ff]/60 transition-all duration-300"
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: i * 0.08 }}
+                className="relative bg-black border border-zinc-800 p-5 clip-corner-tl-br space-y-3 group hover:border-[#00f0ff]/60 hover:bg-[#00f0ff]/5 transition-all duration-300"
               >
                 <div className="flex items-center justify-between font-mono text-xs text-zinc-600">
                   <span className="text-[#00f0ff] font-bold">{ws.step}</span>
@@ -86,7 +91,7 @@ export const InnovationSection: React.FC = () => {
                 <p className="text-xs text-zinc-400 font-sans">
                   {ws.desc}
                 </p>
-              </div>
+              </motion.div>
             ))}
           </div>
         </div>
@@ -111,29 +116,34 @@ export const InnovationSection: React.FC = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: idx * 0.08 }}
-                className="bg-[#05070a] border border-zinc-800 p-6 clip-corner-tl-br hover:border-[#00f0ff]/50 hover:bg-[#070b12] transition-all duration-300 flex flex-col justify-between"
               >
-                <div className="space-y-4">
-                  <div className="flex items-center justify-between">
-                    <span className="text-[10px] font-mono text-[#00f0ff] bg-zinc-950 px-2 py-0.5 border border-zinc-800 uppercase tracking-wider">
-                      {proj.category}
-                    </span>
-                    <proj.icon className="w-5 h-5 text-zinc-400" />
+                <TiltCard className="h-full" maxTilt={8}>
+                  <div className="bg-[#05070a] border border-zinc-800 p-6 clip-corner-tl-br hover:border-[#00f0ff]/50 hover:bg-[#070b12] transition-all duration-300 flex flex-col justify-between h-full"
+                    style={{ transform: "translateZ(30px)", transformStyle: "preserve-3d" }}
+                  >
+                    <div className="space-y-4" style={{ transform: "translateZ(40px)" }}>
+                      <div className="flex items-center justify-between">
+                        <span className="text-[10px] font-mono text-[#00f0ff] bg-zinc-950 px-2 py-0.5 border border-zinc-800 uppercase tracking-wider">
+                          {proj.category}
+                        </span>
+                        <proj.icon className="w-5 h-5 text-zinc-400" />
+                      </div>
+
+                      <h4 className="text-xl font-mono font-bold text-white tracking-tight">
+                        {proj.title}
+                      </h4>
+
+                      <p className="text-xs text-zinc-400 leading-relaxed font-sans">
+                        {proj.desc}
+                      </p>
+                    </div>
+
+                    <div className="pt-4 mt-6 border-t border-zinc-900 flex items-center justify-between text-[11px] font-mono">
+                      <span className="text-zinc-600">STATUS:</span>
+                      <span className="text-[#00f0ff]">{proj.status}</span>
+                    </div>
                   </div>
-
-                  <h4 className="text-xl font-mono font-bold text-white tracking-tight">
-                    {proj.title}
-                  </h4>
-
-                  <p className="text-xs text-zinc-400 leading-relaxed font-sans">
-                    {proj.desc}
-                  </p>
-                </div>
-
-                <div className="pt-4 mt-6 border-t border-zinc-900 flex items-center justify-between text-[11px] font-mono">
-                  <span className="text-zinc-600">STATUS:</span>
-                  <span className="text-[#00f0ff]">{proj.status}</span>
-                </div>
+                </TiltCard>
               </motion.div>
             ))}
           </div>

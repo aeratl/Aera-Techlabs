@@ -5,6 +5,8 @@ import { Navbar } from "@/components/navigation/Navbar";
 import { Footer } from "@/components/Footer";
 import { Glow } from "@/components/ui/Glow";
 import { HudOverlay } from "@/components/ui/HudOverlay";
+import { ScrollProgress } from "@/components/ui/ScrollProgress";
+import { Intro } from "@/components/ui/Intro";
 
 const spaceGrotesk = Space_Grotesk({
   variable: "--font-space-grotesk",
@@ -131,6 +133,8 @@ export default function RootLayout({
         />
       </head>
       <body className="bg-black text-white font-sans antialiased min-h-screen flex flex-col selection:bg-[#00f0ff] selection:text-black">
+        <Intro />
+        <ScrollProgress />
         <Glow />
         <HudOverlay />
         <Navbar />
