@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Playfair_Display, Inter, Fraunces } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/navigation/Navbar";
@@ -26,11 +26,11 @@ const fraunces = Fraunces({
 export const metadata: Metadata = {
   metadataBase: new URL("https://theaera.in"),
   title: {
-    default: "Aera | Aera TechLabs — Engineering Intelligent Systems",
+    default: "Aera | Aera TechLabs â€” Engineering Intelligent Systems",
     template: "%s | Aera",
   },
   description:
-    "Aera (Aera TechLabs) is a technology and innovation company engineering intelligent software, autonomous robotics, bio-mechatronics, and artificial intelligence systems.",
+    "Aera — a deep-tech company building intelligent software, autonomous robots, and AI systems that solve real-world problems. Visit theaera.in.",
   keywords: [
     "Aera",
     "the Aera",
@@ -55,6 +55,7 @@ export const metadata: Metadata = {
     "Hiba K V",
   ],
   authors: [{ name: "Aera TechLabs", url: "https://theaera.in" }],
+  applicationName: "Aera",
   creator: "Aera TechLabs",
   publisher: "Aera TechLabs",
   alternates: {
@@ -66,7 +67,7 @@ export const metadata: Metadata = {
     apple: "/aera_logo.jpeg",
   },
   openGraph: {
-    title: "Aera | Aera TechLabs — Engineering Intelligent Systems",
+    title: "Aera | Aera TechLabs â€” Engineering Intelligent Systems",
     description:
       "Aera develops intelligent software, autonomous systems, robotics, and next-generation engineering technologies.",
     url: "https://theaera.in",
@@ -84,7 +85,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Aera | Aera TechLabs — Engineering Intelligent Systems",
+    title: "Aera | Aera TechLabs â€” Engineering Intelligent Systems",
     description:
       "Aera develops intelligent software, autonomous systems, robotics, and next-generation engineering technologies.",
     images: ["https://theaera.in/aera_logo.jpeg"],
