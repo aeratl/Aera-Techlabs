@@ -26,11 +26,11 @@ const fraunces = Fraunces({
 export const metadata: Metadata = {
   metadataBase: new URL("https://theaera.in"),
   title: {
-    default: "Aera | Aera TechLabs â€” Engineering Intelligent Systems",
+    default: "Aera | Aera TechLabs - Engineering Intelligent Systems",
     template: "%s | Aera",
   },
   description:
-    "Aera — a deep-tech company building intelligent software, autonomous robots, and AI systems that solve real-world problems. Visit theaera.in.",
+    "Aera - a deep-tech company building intelligent software, autonomous robots, and AI systems that solve real-world problems. Visit theaera.in.",
   keywords: [
     "Aera",
     "the Aera",
@@ -66,8 +66,14 @@ export const metadata: Metadata = {
     shortcut: "/aera_logo.jpeg",
     apple: "/aera_logo.jpeg",
   },
+  verification: {
+    google: "REPLACE_WITH_GOOGLE_VERIFICATION_CODE",
+    other: {
+      "msvalidate.01": "REPLACE_WITH_BING_VERIFICATION_CODE",
+    },
+  },
   openGraph: {
-    title: "Aera | Aera TechLabs â€” Engineering Intelligent Systems",
+    title: "Aera | Aera TechLabs - Engineering Intelligent Systems",
     description:
       "Aera develops intelligent software, autonomous systems, robotics, and next-generation engineering technologies.",
     url: "https://theaera.in",
@@ -85,7 +91,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Aera | Aera TechLabs â€” Engineering Intelligent Systems",
+    title: "Aera | Aera TechLabs - Engineering Intelligent Systems",
     description:
       "Aera develops intelligent software, autonomous systems, robotics, and next-generation engineering technologies.",
     images: ["https://theaera.in/aera_logo.jpeg"],
