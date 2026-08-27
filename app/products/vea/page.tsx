@@ -13,7 +13,7 @@ export default function VeaPage() {
         {/* Hero */}
         <div className="space-y-6 border-b border-zinc-900 pb-12">
           <div className="flex items-center gap-3">
-            <SectionLabel number="SYS-04" title="INTELLIGENT SYSTEM" statusDot />
+            <SectionLabel number="SYS-04" title="INTELLIGENT SYSTEM" />
             <span className="text-xs font-mono text-[#00f0ff] bg-[#00f0ff]/10 px-2 py-0.5 border border-[#00f0ff]/30">
               SPATIAL AI
             </span>

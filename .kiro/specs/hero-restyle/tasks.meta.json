@@ -1,0 +1,272 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Add `Fraunces` import from `next/font/google` alongside the existing `Playfair_Display` and `Inter` imports": [
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787828571092
+      },
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787828581284
+      },
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787828688998
+      }
+    ],
+    "2.1 Add an `@theme` block that maps `--font-fraunces` and `--font-inter` to their fallback chains": [
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787828571135
+      },
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787828582243
+      },
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787828690145
+      }
+    ],
+    "3.1 Replace the boot-line array with warm-tone equivalents, preserving stage indexes": [
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787828571174
+      },
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787828584097
+      },
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787828691279
+      }
+    ],
+    "3.2 Remove the corner flourish block (the `[\"✦\",\"✦\",\"✦\",\"✦\"].map(...)` render at the bottom of the component)": [
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787828571209
+      },
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787828584352
+      },
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787828692599
+      }
+    ],
+    "4.1 Delete the `<motion.div>` wrapper containing `<SectionLabel statusDot title=\"STUDIO ONLINE\" />` in its entirety": [
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787828571245
+      },
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787828698249
+      },
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787829116385
+      }
+    ],
+    "5.1 Rewrite the `<h1>` text content to sentence-case copy and apply `font-fraunces`": [
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787828571296
+      },
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787828699141
+      },
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787829117568
+      }
+    ],
+    "6.1 Replace the subhead `<p>` text and swap `font-sans` for `font-inter`": [
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787828571331
+      },
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787828700101
+      },
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787829118568
+      }
+    ],
+    "7.1 Remove the animated `<motion.div>` containing `<Palette />`, `VER: 4.8.0-RELEASE`, and `<ArrowDown />` from the bottom metadata bar": [
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787828571367
+      },
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787828701159
+      },
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787829120554
+      }
+    ],
+    "7.2 Apply `font-inter` to the outer metadata bar container element by replacing `font-serif` with `font-inter`": [
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787828571404
+      },
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787829132225
+      },
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787829144817
+      }
+    ],
+    "8. Checkpoint — verify the build compiles clean": [
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787828571441
+      },
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787829161067
+      },
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787829192457
+      }
+    ],
+    "9.1 Create `__tests__/hero-restyle/Hero.restyle.test.tsx` using Vitest + React Testing Library": [
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787828571498
+      },
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787829199312
+      },
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787829712328
+      }
+    ],
+    "10. Final checkpoint — Ensure all tests pass": [
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787828571555
+      },
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787829740610
+      },
+      {
+        "executionId": "651c829a-67ed-4784-acf2-36f04e999872",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787829865352
+      }
+    ],
+    "1. Wire Fraunces font in `app/layout.tsx`": [
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787828689034
+      }
+    ],
+    "2. Expose `font-fraunces` and `font-inter` Tailwind utilities in `app/globals.css`": [
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787828690189
+      }
+    ],
+    "3. Update `components/ui/Intro.tsx` — boot lines and flourishes": [
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787828692637
+      }
+    ],
+    "4. Update `components/hero/Hero.tsx` — status badge": [
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787829116447
+      }
+    ],
+    "5. Update `components/hero/Hero.tsx` — headline copy, casing, and font": [
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787829117617
+      }
+    ],
+    "6. Update `components/hero/Hero.tsx` — subhead copy and font": [
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787829118623
+      }
+    ],
+    "7. Update `components/hero/Hero.tsx` — bottom metadata bar": [
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787829144856
+      }
+    ],
+    "9. Write tests for Hero restyle": [
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787829712383
+      }
+    ],
+    "9.2 Create `__tests__/hero-restyle/Intro.restyle.test.tsx` using Vitest + React Testing Library": [
+      {
+        "executionId": "cceb317c-d846-4eaa-b0a5-5ef3cb093bb6",
+        "chatSessionId": "sess_e48ac2f7-f2db-46da-b34b-258ea713cd2a",
+        "timestamp": 1787829736208
+      }
+    ]
+  }
+}

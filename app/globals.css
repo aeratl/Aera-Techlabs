@@ -2,38 +2,38 @@
 
 @layer base {
   :root {
-    --background: #1a1410;
-    --foreground: #f5efe6;
-    --gold: #d4a574;
-    --gold-glow: rgba(212, 165, 116, 0.4);
-    --terracotta: #c87856;
+    --background: #000000;
+    --foreground: #ffffff;
+    --gold: #e2e8f0;
+    --gold-glow: rgba(255, 255, 255, 0.1);
+    --terracotta: #a8a29e;
     --sage: #7a8b6f;
-    --border-dark: rgba(245, 239, 230, 0.1);
-    --border-gold: rgba(212, 165, 116, 0.3);
+    --border-dark: rgba(255, 255, 255, 0.08);
+    --border-gold: rgba(255, 255, 255, 0.15);
   }
 
   body {
-    background-color: #1a1410;
-    color: #f5efe6;
+    background-color: #000000;
+    color: #ffffff;
     overflow-x: hidden;
-    selection-background-color: #d4a574;
-    selection-color: #1a1410;
+    selection-background-color: #ffffff;
+    selection-color: #000000;
   }
 }
 
 /* Artistic Paper / Canvas Texture */
 .canvas-texture {
   background-image:
-    radial-gradient(ellipse at 20% 30%, rgba(212, 165, 116, 0.06) 0%, transparent 50%),
-    radial-gradient(ellipse at 80% 70%, rgba(200, 120, 86, 0.05) 0%, transparent 50%),
-    radial-gradient(ellipse at 50% 50%, rgba(122, 139, 111, 0.03) 0%, transparent 60%);
+    radial-gradient(ellipse at 20% 30%, rgba(255, 255, 255, 0.015) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 70%, rgba(255, 255, 255, 0.015) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 50%, rgba(255, 255, 255, 0.01) 0%, transparent 60%);
 }
 
 .canvas-texture-dense {
   background-image:
-    radial-gradient(circle at 25% 25%, rgba(212, 165, 116, 0.08) 0%, transparent 40%),
-    radial-gradient(circle at 75% 75%, rgba(200, 120, 86, 0.06) 0%, transparent 40%),
-    radial-gradient(circle at 50% 10%, rgba(122, 139, 111, 0.04) 0%, transparent 50%);
+    radial-gradient(circle at 25% 25%, rgba(255, 255, 255, 0.015) 0%, transparent 40%),
+    radial-gradient(circle at 75% 75%, rgba(255, 255, 255, 0.01) 0%, transparent 40%),
+    radial-gradient(circle at 50% 10%, rgba(255, 255, 255, 0.01) 0%, transparent 50%);
 }
 
 /* Painterly Brush Sweep */
@@ -49,7 +49,7 @@
   left: 0;
   right: 0;
   height: 3px;
-  background: linear-gradient(90deg, transparent, rgba(212, 165, 116, 0.7), rgba(200, 120, 86, 0.5), transparent);
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.03), transparent);
   animation: brush-sweep 5s ease-in-out infinite;
   pointer-events: none;
   z-index: 20;
@@ -73,8 +73,8 @@
 }
 
 @keyframes pulse-glow {
-  0%, 100% { box-shadow: 0 0 15px rgba(212, 165, 116, 0.2); }
-  50% { box-shadow: 0 0 30px rgba(212, 165, 116, 0.5); }
+  0%, 100% { box-shadow: 0 0 15px rgba(255, 255, 255, 0.04); }
+  50% { box-shadow: 0 0 30px rgba(255, 255, 255, 0.08); }
 }
 
 @keyframes float {
@@ -117,19 +117,19 @@
 }
 
 .glow-gold {
-  text-shadow: 0 0 14px rgba(212, 165, 116, 0.5);
+  text-shadow: 0 0 30px rgba(255, 255, 255, 0.1);
 }
 
 .glow-terracotta {
-  text-shadow: 0 0 14px rgba(200, 120, 86, 0.5);
+  text-shadow: 0 0 14px rgba(255, 255, 255, 0.08);
 }
 
 .box-glow-gold {
-  box-shadow: 0 0 20px rgba(212, 165, 116, 0.2);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.04);
 }
 
 .box-glow-gold-lg {
-  box-shadow: 0 0 40px rgba(212, 165, 116, 0.35);
+  box-shadow: 0 0 40px rgba(255, 255, 255, 0.06);
 }
 
 /* Hand-drawn underline accent */
@@ -144,7 +144,7 @@
   left: 0;
   width: 100%;
   height: 6px;
-  background: linear-gradient(90deg, rgba(212, 165, 116, 0.6), rgba(200, 120, 86, 0.4), transparent);
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.1), transparent);
   border-radius: 50% 50% 0 0 / 100% 100% 0 0;
   transform: scaleX(0);
   transform-origin: left;
@@ -162,15 +162,20 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: #1a1410;
-  border-left: 1px solid rgba(245, 239, 230, 0.05);
+  background: #000000;
+  border-left: 1px solid rgba(255, 255, 255, 0.04);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(212, 165, 116, 0.3);
+  background: rgba(255, 255, 255, 0.12);
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(212, 165, 116, 0.6);
+  background: rgba(255, 255, 255, 0.25);
+}
+
+@theme {
+  --font-fraunces: "Fraunces", "Cabinet Grotesk", serif;
+  --font-inter: "Inter", "Public Sans", sans-serif;
 }

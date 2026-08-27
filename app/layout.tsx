@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Playfair_Display, Inter } from "next/font/google";
+import { Playfair_Display, Inter, Fraunces } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/navigation/Navbar";
 import { Footer } from "@/components/Footer";
@@ -15,6 +15,11 @@ const playfairDisplay = Playfair_Display({
 
 const inter = Inter({
   variable: "--font-sans",
+  subsets: ["latin"],
+});
+
+const fraunces = Fraunces({
+  variable: "--font-fraunces",
   subsets: ["latin"],
 });
 
@@ -124,7 +129,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${playfairDisplay.variable} ${inter.variable} dark scroll-smooth`}
+      className={`${playfairDisplay.variable} ${inter.variable} ${fraunces.variable} dark scroll-smooth`}
     >
       <head>
         <script
@@ -132,7 +137,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className="bg-[#1a1410] text-[#f5efe6] font-sans antialiased min-h-screen flex flex-col selection:bg-[#d4a574] selection:text-[#1a1410]">
+      <body className="bg-black text-white font-sans antialiased min-h-screen flex flex-col selection:bg-white selection:text-black">
         <Intro />
         <ScrollProgress />
         <Glow />

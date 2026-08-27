@@ -4,14 +4,14 @@ import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { SectionLabel } from "@/components/ui/SectionLabel";
 import { NeonButton } from "@/components/ui/NeonButton";
-import { Cpu, Bot, Compass, Code, Terminal, Layers, CheckCircle2, Microchip, Zap } from "lucide-react";
+import { Cpu, Bot, Compass, Code, Terminal, CheckCircle2 } from "lucide-react";
 
 const domains = [
   {
     id: "ai",
     number: "01",
-    title: "ARTIFICIAL INTELLIGENCE",
-    subtitle: "Neural Perception & Reasoning Engine",
+    title: "Artificial intelligence",
+    subtitle: "Neural perception & reasoning engine",
     icon: Cpu,
     desc: "Aera builds multi-modal transformer architectures optimized for low-power edge TPU/NPU devices. Our models process vision, LiDAR point clouds, acoustic wave signals, and sensor streams with sub-millisecond latency.",
     specs: [
@@ -34,8 +34,8 @@ await agent.engageNeuralLoop({ latencyMaxMs: 1.0 });`,
   {
     id: "robotics",
     number: "02",
-    title: "ROBOTICS & MECHATRONICS",
-    subtitle: "Physical Systems & Bio-Inspired Actuation",
+    title: "Robotics & mechatronics",
+    subtitle: "Physical systems & bio-inspired actuation",
     icon: Bot,
     desc: "From soft pneumatic exoskeletons to omni-directional wind harvesting dynamics, Aera mechatronics combine custom brushless motor control, precision strain-gauge sensors, and ROS2 middleware.",
     specs: [
@@ -60,12 +60,12 @@ class ActuatorController : public rclcpp::Node {
   {
     id: "autonomy",
     number: "03",
-    title: "AUTONOMOUS SYSTEMS",
-    subtitle: "SLAM Mapping & Environment Pathing",
+    title: "Autonomous systems",
+    subtitle: "SLAM mapping & environment pathing",
     icon: Compass,
     desc: "Our autonomous pathfinding algorithms construct dense 3D voxel occupancy maps in real time, navigating unmapped physical spaces, extreme weather conditions, and GPS-denied indoor environments.",
     specs: [
-      "GPS-Denied 3D LiDAR SLAM",
+      "GPS-denied 3D LiDAR SLAM",
       "Dynamic obstacle velocity vectoring",
       "Multi-vehicle swarm pathing optimization",
       "Sub-centimeter spatial accuracy",
@@ -81,13 +81,13 @@ const path = voxelGrid.computeOptimalVector({
   {
     id: "software",
     number: "04",
-    title: "INTELLIGENT SOFTWARE",
-    subtitle: "High-Throughput Distributed Stack",
+    title: "Intelligent software",
+    subtitle: "High-throughput distributed stack",
     icon: Code,
     desc: "Aera's software platform connects hardware edge nodes to enterprise user control interfaces with zero-trust encryption, reactive WebSockets, and event-driven microservices.",
     specs: [
       "gRPC & WebSockets low-latency streaming",
-      "Zero-Trust AES-256 end-to-end encryption",
+      "Zero-trust AES-256 end-to-end encryption",
       "Reactive Next.js & WebGPU visualization",
       "High-concurrency Rust/Go microservices",
     ],
@@ -107,19 +107,15 @@ export default function TechnologyPage() {
 
   return (
     <div className="min-h-screen pt-32 pb-24 px-4 sm:px-6 lg:px-8 bg-black">
-      {/* Background HUD Grid */}
-      <div className="absolute inset-0 hud-grid opacity-15 pointer-events-none" />
-
       <div className="max-w-7xl mx-auto space-y-16 relative z-10">
-        
+
         {/* Page Header */}
         <div className="space-y-4 max-w-3xl">
-          <SectionLabel number="01" title="TECHNOLOGY ARCHITECTURE" statusDot />
-          <h1 className="text-5xl sm:text-7xl font-black font-mono tracking-tight text-white uppercase leading-tight">
-            ENGINEERING <br />
-            <span className="text-[#00f0ff] glow-cyan">DEEP TECH.</span>
+          <SectionLabel number="01" title="Technology architecture" />
+          <h1 className="text-5xl sm:text-7xl font-black font-fraunces tracking-tight text-white leading-tight">
+            Engineering deep tech.
           </h1>
-          <p className="text-zinc-400 font-sans text-base sm:text-lg">
+          <p className="text-stone-400 font-inter text-base sm:text-lg">
             Explore the core technical domains, code abstractions, and hardware frameworks that power Aera TechLabs' intelligent systems.
           </p>
         </div>
@@ -132,17 +128,17 @@ export default function TechnologyPage() {
               onClick={() => setActiveDomain(dom)}
               className={`p-5 text-left border clip-corner-tl-br transition-all duration-300 ${
                 activeDomain.id === dom.id
-                  ? "bg-[#05070a] border-[#00f0ff] box-glow-cyan"
-                  : "bg-black border-zinc-800 hover:border-zinc-700 text-zinc-400"
+                  ? "bg-neutral-950 border-white/30 text-white"
+                  : "bg-black border-white/10 hover:border-white/20 text-stone-400"
               }`}
             >
-              <span className="text-xs font-mono text-zinc-600 block mb-1">{dom.number}</span>
+              <span className="text-xs font-inter text-stone-600 block mb-1">{dom.number}</span>
               <span
-                className={`font-mono text-sm font-bold uppercase block ${
-                  activeDomain.id === dom.id ? "text-[#00f0ff]" : "text-white"
+                className={`font-inter text-sm font-bold block ${
+                  activeDomain.id === dom.id ? "text-white" : "text-stone-400"
                 }`}
               >
-                {dom.title.split("&")[0]}
+                {dom.title}
               </span>
             </button>
           ))}
@@ -150,75 +146,73 @@ export default function TechnologyPage() {
 
         {/* Selected Domain Breakdown */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-          
+
           {/* Left Spec Column (6 cols) */}
-          <div className="lg:col-span-6 bg-[#05070a] border border-zinc-800 p-8 clip-corner-tl-br space-y-6">
+          <div className="lg:col-span-6 bg-neutral-950 border border-white/10 p-8 clip-corner-tl-br space-y-6">
             <div className="flex items-center gap-4">
-              <div className="p-3 bg-[#00f0ff]/10 border border-[#00f0ff]/30 text-[#00f0ff]">
+              <div className="p-3 bg-white/5 border border-white/10 text-stone-300">
                 <activeDomain.icon className="w-8 h-8" />
               </div>
               <div>
-                <span className="text-xs font-mono text-zinc-500 uppercase tracking-widest block">
+                <span className="text-xs font-inter text-stone-500 block mb-1">
                   {activeDomain.subtitle}
                 </span>
-                <h2 className="text-2xl font-mono font-bold text-white uppercase">
+                <h2 className="text-2xl font-fraunces font-bold text-white">
                   {activeDomain.title}
                 </h2>
               </div>
             </div>
 
-            <p className="text-zinc-300 font-sans text-base leading-relaxed">
+            <p className="text-stone-300 font-inter text-base leading-relaxed">
               {activeDomain.desc}
             </p>
 
-            <div className="space-y-3 pt-4 border-t border-zinc-900">
-              <span className="text-xs font-mono text-[#00f0ff] uppercase tracking-wider block">
-                TECHNICAL BENCHMARKS & ARCHITECTURE:
+            <div className="space-y-3 pt-4 border-t border-white/10">
+              <span className="text-xs font-inter text-stone-500 block">
+                Specifications:
               </span>
               {activeDomain.specs.map((spec) => (
-                <div key={spec} className="flex items-center gap-3 text-xs font-mono text-zinc-300">
-                  <CheckCircle2 className="w-4 h-4 text-[#00f0ff] shrink-0" />
+                <div key={spec} className="flex items-center gap-3 text-xs font-inter text-stone-300">
+                  <CheckCircle2 className="w-4 h-4 text-white shrink-0" />
                   <span>{spec}</span>
                 </div>
               ))}
             </div>
           </div>
 
-          {/* Right Code/Circuit Snippet Preview (6 cols) */}
-          <div className="lg:col-span-6 bg-black border border-zinc-800 p-6 clip-corner-tl-br space-y-4">
-            <div className="flex items-center justify-between pb-3 border-b border-zinc-900 font-mono text-xs">
-              <div className="flex items-center gap-2 text-zinc-400">
-                <Terminal className="w-4 h-4 text-[#00f0ff]" />
-                <span>SPEC_FILE: {activeDomain.id}_architecture.ts</span>
+          {/* Right Code Snippet Preview (6 cols) */}
+          <div className="lg:col-span-6 bg-black border border-white/10 p-6 clip-corner-tl-br space-y-4">
+            <div className="flex items-center pb-3 border-b border-white/10 font-inter text-xs">
+              <div className="flex items-center gap-2 text-stone-500">
+                <Terminal className="w-4 h-4 text-stone-400" />
+                <span>{activeDomain.id}_architecture.ts</span>
               </div>
-              <span className="text-[#00f0ff]">READ_ONLY</span>
             </div>
 
-            <pre className="p-4 bg-zinc-950 border border-zinc-900 font-mono text-xs text-zinc-300 overflow-x-auto leading-relaxed">
+            <pre className="p-4 bg-neutral-950 border border-white/8 font-mono text-xs text-stone-300 overflow-x-auto leading-relaxed">
               <code>{activeDomain.codeSnippet}</code>
             </pre>
 
-            <div className="flex items-center justify-between text-[11px] font-mono text-zinc-600 pt-2">
-              <span>COMPILATION: PASSED</span>
-              <span>SYNAPSE LATENCY: &lt;1ms</span>
+            <div className="flex items-center text-[11px] font-inter text-stone-600 pt-2">
+              <span>v1.0</span>
             </div>
           </div>
 
         </div>
 
         {/* Bottom CTA Banner */}
-        <div className="p-8 bg-[#05070a] border border-zinc-800 clip-corner-tl-br flex flex-col md:flex-row items-center justify-between gap-6">
+        <div className="p-8 bg-neutral-950 border border-white/10 clip-corner-tl-br flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="space-y-2">
-            <h3 className="text-2xl font-mono font-bold text-white uppercase">
-              WANT TO INTEGRATE OUR TECHNOLOGY STACK?
+            <h3 className="text-2xl font-fraunces font-bold text-white">
+              Want to integrate our technology stack?
             </h3>
-            <p className="text-sm text-zinc-400 font-sans">
+            <p className="text-sm text-stone-400 font-inter">
               Our engineering team consults and co-develops custom intelligent hardware and AI software.
             </p>
           </div>
 
           <NeonButton href="/contact" variant="primary" size="lg">
-            INITIATE TECHNICAL TRANSMISSION →
+            Initiate technical transmission →
           </NeonButton>
         </div>
 
