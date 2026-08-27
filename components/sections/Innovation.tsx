@@ -41,7 +41,7 @@ const projects = [
 
 export const InnovationSection: React.FC = () => {
   return (
-    <section className="relative py-24 px-4 sm:px-6 lg:px-8 bg-[#020305] border-t border-zinc-900">
+    <section className="relative py-24 px-4 sm:px-6 lg:px-8 bg-[#1a1410] border-t border-stone-900">
       <div className="max-w-7xl mx-auto space-y-20">
 
         {/* Section Header & Large Statement */}
@@ -52,21 +52,21 @@ export const InnovationSection: React.FC = () => {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-4xl sm:text-6xl lg:text-7xl font-black font-mono tracking-tight text-white uppercase leading-tight"
+            className="text-4xl sm:text-6xl lg:text-7xl font-black font-serif tracking-tight text-[#f5efe6] uppercase leading-tight"
           >
-            WE DON'T JUST BUILD SOFTWARE<span className="text-[#00f0ff]">.</span> <br />
-            <span className="text-[#00f0ff] glow-cyan">WE ENGINEER SYSTEMS.</span>
+            WE DON'T JUST BUILD SOFTWARE<span className="text-[#d4a574]">.</span> <br />
+            <span className="text-[#d4a574] glow-gold">WE ENGINEER SYSTEMS.</span>
           </motion.h2>
 
-          <p className="max-w-3xl text-zinc-400 font-sans text-base sm:text-lg leading-relaxed">
+          <p className="max-w-3xl text-stone-400 font-sans text-base sm:text-lg leading-relaxed">
             Inside the Aera R&D Lab, we bridge physical mechanical engineering with artificial intelligence algorithms to build tangible technology solutions.
           </p>
         </div>
 
         {/* R&D Workflow Visualization */}
         <div className="space-y-6">
-          <h3 className="text-xs font-mono text-zinc-500 uppercase tracking-widest">
-            // INNOVATION PIPELINE & WORKFLOW
+          <h3 className="text-xs font-serif text-stone-500 uppercase tracking-widest">
+            ✦ INNOVATION PIPELINE & WORKFLOW
           </h3>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
@@ -77,18 +77,18 @@ export const InnovationSection: React.FC = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.08 }}
-                className="relative bg-black border border-zinc-800 p-5 clip-corner-tl-br space-y-3 group hover:border-[#00f0ff]/60 hover:bg-[#00f0ff]/5 transition-all duration-300"
+                className="relative bg-[#1a1410] border border-stone-800 p-5 clip-organic space-y-3 group hover:border-[#d4a574]/60 hover:bg-[#d4a574]/5 transition-all duration-300"
               >
-                <div className="flex items-center justify-between font-mono text-xs text-zinc-600">
-                  <span className="text-[#00f0ff] font-bold">{ws.step}</span>
+                <div className="flex items-center justify-between font-serif text-xs text-stone-600">
+                  <span className="text-[#d4a574] font-bold">{ws.step}</span>
                   {i < workflowSteps.length - 1 && (
-                    <ArrowRight className="hidden lg:block w-4 h-4 text-zinc-700 group-hover:text-[#00f0ff]" />
+                    <ArrowRight className="hidden lg:block w-4 h-4 text-stone-700 group-hover:text-[#d4a574]" />
                   )}
                 </div>
-                <h4 className="font-mono text-lg font-bold text-white group-hover:text-[#00f0ff]">
+                <h4 className="font-serif text-lg font-bold text-[#f5efe6] group-hover:text-[#d4a574]">
                   {ws.name}
                 </h4>
-                <p className="text-xs text-zinc-400 font-sans">
+                <p className="text-xs text-stone-400 font-sans">
                   {ws.desc}
                 </p>
               </motion.div>
@@ -99,11 +99,11 @@ export const InnovationSection: React.FC = () => {
         {/* Selected Experimental R&D Projects */}
         <div className="space-y-8">
           <div className="flex items-center justify-between">
-            <h3 className="text-xs font-mono text-zinc-500 uppercase tracking-widest">
-              // FEATURED EXPERIMENTAL PROJECTS & HARDWARE
+            <h3 className="text-xs font-serif text-stone-500 uppercase tracking-widest">
+              ✦ FEATURED EXPERIMENTAL PROJECTS & HARDWARE
             </h3>
 
-            <Link href="/innovation" className="text-xs font-mono text-[#00f0ff] hover:underline flex items-center gap-1">
+            <Link href="/innovation" className="text-xs font-serif text-[#d4a574] hover:underline flex items-center gap-1">
               VIEW LAB ARCHIVE →
             </Link>
           </div>
@@ -118,29 +118,29 @@ export const InnovationSection: React.FC = () => {
                 transition={{ duration: 0.4, delay: idx * 0.08 }}
               >
                 <TiltCard className="h-full" maxTilt={8}>
-                  <div className="bg-[#05070a] border border-zinc-800 p-6 clip-corner-tl-br hover:border-[#00f0ff]/50 hover:bg-[#070b12] transition-all duration-300 flex flex-col justify-between h-full"
+                  <div className="bg-[#2a2018] border border-stone-800 p-6 clip-organic hover:border-[#d4a574]/50 hover:bg-[#2e231a] transition-all duration-300 flex flex-col justify-between h-full"
                     style={{ transform: "translateZ(30px)", transformStyle: "preserve-3d" }}
                   >
                     <div className="space-y-4" style={{ transform: "translateZ(40px)" }}>
                       <div className="flex items-center justify-between">
-                        <span className="text-[10px] font-mono text-[#00f0ff] bg-zinc-950 px-2 py-0.5 border border-zinc-800 uppercase tracking-wider">
+                        <span className="text-[10px] font-serif text-[#d4a574] bg-stone-950 px-2 py-0.5 border border-stone-800 uppercase tracking-wider rounded-full">
                           {proj.category}
                         </span>
-                        <proj.icon className="w-5 h-5 text-zinc-400" />
+                        <proj.icon className="w-5 h-5 text-stone-400" />
                       </div>
 
-                      <h4 className="text-xl font-mono font-bold text-white tracking-tight">
+                      <h4 className="text-xl font-serif font-bold text-[#f5efe6] tracking-tight">
                         {proj.title}
                       </h4>
 
-                      <p className="text-xs text-zinc-400 leading-relaxed font-sans">
+                      <p className="text-xs text-stone-400 leading-relaxed font-sans">
                         {proj.desc}
                       </p>
                     </div>
 
-                    <div className="pt-4 mt-6 border-t border-zinc-900 flex items-center justify-between text-[11px] font-mono">
-                      <span className="text-zinc-600">STATUS:</span>
-                      <span className="text-[#00f0ff]">{proj.status}</span>
+                    <div className="pt-4 mt-6 border-t border-stone-900 flex items-center justify-between text-[11px] font-serif">
+                      <span className="text-stone-600">STATUS:</span>
+                      <span className="text-[#d4a574]">{proj.status}</span>
                     </div>
                   </div>
                 </TiltCard>

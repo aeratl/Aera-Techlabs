@@ -4,7 +4,7 @@ import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { SectionLabel } from "@/components/ui/SectionLabel";
 import { NeonButton } from "@/components/ui/NeonButton";
-import { Wind, Bot, Pill, ShoppingCart, Activity, Cpu, ArrowRight, Layers, Wrench, Shield } from "lucide-react";
+import { Wind, Bot, Pill, ShoppingCart, Activity, Cpu } from "lucide-react";
 
 const rAndDProjects = [
   {
@@ -67,34 +67,33 @@ export default function InnovationPage() {
   const [activeTab, setActiveTab] = useState("ALL");
 
   return (
-    <div className="min-h-screen pt-32 pb-24 px-4 sm:px-6 lg:px-8 bg-black">
-      {/* Background HUD Grid */}
-      <div className="absolute inset-0 hud-grid opacity-15 pointer-events-none" />
+    <div className="min-h-screen pt-32 pb-24 px-4 sm:px-6 lg:px-8 bg-[#1a1410]">
+      <div className="absolute inset-0 canvas-texture opacity-15 pointer-events-none" />
 
       <div className="max-w-7xl mx-auto space-y-16 relative z-10">
         
         {/* Header */}
         <div className="space-y-6 max-w-4xl">
           <SectionLabel number="03" title="R&D LAB ARCHIVE" statusDot />
-          <h1 className="text-5xl sm:text-7xl font-black font-mono tracking-tight text-white uppercase leading-tight">
-            WE DON'T JUST BUILD SOFTWARE<span className="text-[#00f0ff]">.</span> <br />
-            <span className="text-[#00f0ff] glow-cyan">WE ENGINEER SYSTEMS.</span>
+          <h1 className="text-5xl sm:text-7xl font-black font-serif tracking-tight text-[#f5efe6] uppercase leading-tight">
+            WE DON'T JUST BUILD SOFTWARE<span className="text-[#d4a574]">.</span> <br />
+            <span className="text-[#d4a574] glow-gold">WE ENGINEER SYSTEMS.</span>
           </h1>
-          <p className="text-zinc-400 font-sans text-base sm:text-lg leading-relaxed">
+          <p className="text-stone-400 font-sans text-base sm:text-lg leading-relaxed">
             The Aera R&D Innovation Lab is where physical hardware, mechanical prototyping, and neural software intersect.
           </p>
         </div>
 
         {/* Workflow Diagram Banner */}
-        <div className="bg-[#05070a] border border-zinc-800 p-8 clip-corner-tl-br space-y-6">
-          <div className="flex items-center justify-between border-b border-zinc-900 pb-4">
-            <span className="text-xs font-mono text-[#00f0ff] font-bold uppercase">
-              // R&D SYSTEM WORKFLOW PIPELINE
+        <div className="bg-[#2a2018] border border-stone-800 p-8 clip-organic space-y-6">
+          <div className="flex items-center justify-between border-b border-stone-900 pb-4">
+            <span className="text-xs font-serif text-[#d4a574] font-bold uppercase">
+              ✦ R&D SYSTEM WORKFLOW PIPELINE
             </span>
-            <span className="text-xs font-mono text-zinc-500">LAB PROTOCOL 2026</span>
+            <span className="text-xs font-serif text-stone-500">LAB PROTOCOL 2026</span>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-5 gap-4 text-center font-mono">
+          <div className="grid grid-cols-1 sm:grid-cols-5 gap-4 text-center font-serif">
             {[
               { step: "01", label: "IDEA" },
               { step: "02", label: "DESIGN" },
@@ -102,9 +101,9 @@ export default function InnovationPage() {
               { step: "04", label: "INTELLIGENCE" },
               { step: "05", label: "DEPLOYMENT" },
             ].map((s, idx) => (
-              <div key={s.step} className="p-4 bg-black border border-zinc-800 space-y-1">
-                <span className="text-xs text-zinc-600 block">{s.step}</span>
-                <span className="text-lg font-bold text-white uppercase">{s.label}</span>
+              <div key={s.step} className="p-4 bg-[#1a1410] border border-stone-800 space-y-1 rounded-xl">
+                <span className="text-xs text-stone-600 block">{s.step}</span>
+                <span className="text-lg font-bold text-[#f5efe6] uppercase">{s.label}</span>
               </div>
             ))}
           </div>
@@ -119,29 +118,29 @@ export default function InnovationPage() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: idx * 0.08 }}
-              className="bg-[#05070a] border border-zinc-800 p-8 clip-corner-tl-br flex flex-col justify-between space-y-6 hover:border-[#00f0ff]/60 hover:shadow-[0_0_30px_rgba(0,240,255,0.15)] transition-all duration-300"
+              className="bg-[#2a2018] border border-stone-800 p-8 clip-organic flex flex-col justify-between space-y-6 hover:border-[#d4a574]/60 hover:shadow-[0_0_30px_rgba(212,165,116,0.15)] transition-all duration-300"
             >
               <div className="space-y-4">
                 <div className="flex items-center justify-between">
-                  <span className="text-[10px] font-mono text-[#00f0ff] bg-zinc-950 px-2 py-0.5 border border-zinc-800 uppercase">
+                  <span className="text-[10px] font-serif text-[#d4a574] bg-stone-950 px-2 py-0.5 border border-stone-800 uppercase rounded-full">
                     {proj.category}
                   </span>
-                  <proj.icon className="w-6 h-6 text-[#00f0ff]" />
+                  <proj.icon className="w-6 h-6 text-[#d4a574]" />
                 </div>
 
-                <h3 className="text-2xl font-mono font-bold text-white tracking-tight">
+                <h3 className="text-2xl font-serif font-bold text-[#f5efe6] tracking-tight">
                   {proj.name}
                 </h3>
 
-                <p className="text-sm text-zinc-400 font-sans leading-relaxed">
+                <p className="text-sm text-stone-400 font-sans leading-relaxed">
                   {proj.desc}
                 </p>
 
                 <div className="space-y-1 pt-2">
-                  <span className="text-[11px] font-mono text-zinc-500 block">KEY SPECS:</span>
+                  <span className="text-[11px] font-serif text-stone-500 block">KEY SPECS:</span>
                   <div className="flex flex-wrap gap-1.5">
                     {proj.techSpecs.map((spec) => (
-                      <span key={spec} className="text-[10px] font-mono text-zinc-400 bg-black px-2 py-0.5 border border-zinc-800">
+                      <span key={spec} className="text-[10px] font-serif text-stone-400 bg-[#1a1410] px-2 py-0.5 border border-stone-800 rounded-full">
                         {spec}
                       </span>
                     ))}
@@ -149,20 +148,20 @@ export default function InnovationPage() {
                 </div>
               </div>
 
-              <div className="pt-4 border-t border-zinc-900 flex items-center justify-between text-xs font-mono">
-                <span className="text-zinc-600">STAGE:</span>
-                <span className="text-[#00f0ff] font-bold">{proj.phase}</span>
+              <div className="pt-4 border-t border-stone-900 flex items-center justify-between text-xs font-serif">
+                <span className="text-stone-600">STAGE:</span>
+                <span className="text-[#d4a574] font-bold">{proj.phase}</span>
               </div>
             </motion.div>
           ))}
         </div>
 
         {/* CTA */}
-        <div className="p-8 bg-[#05070a] border border-zinc-800 clip-corner-tl-br text-center space-y-4">
-          <h2 className="text-3xl font-mono font-bold text-white uppercase">
+        <div className="p-8 bg-[#2a2018] border border-stone-800 clip-organic text-center space-y-4">
+          <h2 className="text-3xl font-serif font-bold text-[#f5efe6] uppercase">
             HAVE A CUSTOM SYSTEM REQUIREMENT?
           </h2>
-          <p className="text-zinc-400 font-sans max-w-xl mx-auto text-sm">
+          <p className="text-stone-400 font-sans max-w-xl mx-auto text-sm">
             Partner with Aera TechLabs R&D engineers to prototype, test, and deploy intelligent hardware solutions.
           </p>
           <NeonButton href="/contact" variant="primary" size="lg">

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Space_Grotesk, JetBrains_Mono } from "next/font/google";
+import { Playfair_Display, Inter } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/navigation/Navbar";
 import { Footer } from "@/components/Footer";
@@ -8,13 +8,13 @@ import { HudOverlay } from "@/components/ui/HudOverlay";
 import { ScrollProgress } from "@/components/ui/ScrollProgress";
 import { Intro } from "@/components/ui/Intro";
 
-const spaceGrotesk = Space_Grotesk({
-  variable: "--font-space-grotesk",
+const playfairDisplay = Playfair_Display({
+  variable: "--font-serif",
   subsets: ["latin"],
 });
 
-const jetbrainsMono = JetBrains_Mono({
-  variable: "--font-jetbrains-mono",
+const inter = Inter({
+  variable: "--font-sans",
   subsets: ["latin"],
 });
 
@@ -124,7 +124,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${spaceGrotesk.variable} ${jetbrainsMono.variable} dark scroll-smooth`}
+      className={`${playfairDisplay.variable} ${inter.variable} dark scroll-smooth`}
     >
       <head>
         <script
@@ -132,7 +132,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className="bg-black text-white font-sans antialiased min-h-screen flex flex-col selection:bg-[#00f0ff] selection:text-black">
+      <body className="bg-[#1a1410] text-[#f5efe6] font-sans antialiased min-h-screen flex flex-col selection:bg-[#d4a574] selection:text-[#1a1410]">
         <Intro />
         <ScrollProgress />
         <Glow />

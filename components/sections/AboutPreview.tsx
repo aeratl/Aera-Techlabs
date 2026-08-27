@@ -9,7 +9,7 @@ import { TiltCard } from "../ui/TiltCard";
 
 export const AboutPreview: React.FC = () => {
   return (
-    <section className="relative py-24 px-4 sm:px-6 lg:px-8 bg-black border-t border-zinc-900">
+    <section className="relative py-24 px-4 sm:px-6 lg:px-8 bg-[#1a1410] border-t border-stone-900">
       <div className="max-w-7xl mx-auto space-y-16">
 
         {/* Section Header */}
@@ -21,13 +21,13 @@ export const AboutPreview: React.FC = () => {
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              className="text-4xl sm:text-6xl font-black font-mono tracking-tight text-white uppercase leading-none"
+              className="text-4xl sm:text-6xl font-black font-serif tracking-tight text-[#f5efe6] uppercase leading-none"
             >
               TECHNOLOGY <br />
-              <span className="text-[#00f0ff] glow-cyan">WITHOUT LIMITS.</span>
+              <span className="text-[#d4a574] glow-gold">WITHOUT LIMITS.</span>
             </motion.h2>
 
-            <p className="text-zinc-300 font-sans text-base sm:text-lg leading-relaxed border-l-2 border-[#00f0ff]/50 pl-4">
+            <p className="text-stone-300 font-sans text-base sm:text-lg leading-relaxed border-l-2 border-[#d4a574]/50 pl-4">
               Aera TechLabs is a technology and innovation company focused on developing intelligent software, autonomous systems, robotics and engineering technologies designed to solve real-world problems.
             </p>
 
@@ -48,18 +48,18 @@ export const AboutPreview: React.FC = () => {
               viewport={{ once: true }}
             >
               <TiltCard className="w-full" maxTilt={6}>
-                <div className="bg-[#05070a] border border-zinc-800 p-6 clip-corner-tl-br space-y-3 box-glow-cyan"
+                <div className="bg-[#2a2018] border border-stone-800 p-6 clip-organic space-y-3 box-glow-gold"
                   style={{ transform: "translateZ(30px)", transformStyle: "preserve-3d" }}
                 >
                   <div className="flex items-center gap-3" style={{ transform: "translateZ(40px)" }}>
-                    <div className="p-2 bg-[#00f0ff]/10 text-[#00f0ff] border border-[#00f0ff]/30">
+                    <div className="p-2 bg-[#d4a574]/10 text-[#d4a574] border border-[#d4a574]/30 rounded-lg">
                       <Target className="w-5 h-5" />
                     </div>
-                    <h3 className="font-mono text-xl font-bold text-white uppercase">
+                    <h3 className="font-serif text-xl font-bold text-[#f5efe6] uppercase">
                       MISSION
                     </h3>
                   </div>
-                  <p className="text-sm text-zinc-300 font-sans leading-relaxed">
+                  <p className="text-sm text-stone-300 font-sans leading-relaxed">
                     Build technology that turns ambitious ideas into useful real-world systems.
                   </p>
                 </div>
@@ -74,18 +74,18 @@ export const AboutPreview: React.FC = () => {
               transition={{ delay: 0.1 }}
             >
               <TiltCard className="w-full" maxTilt={6}>
-                <div className="bg-[#05070a] border border-zinc-800 p-6 clip-corner-tl-br space-y-3 box-glow-cyan"
+                <div className="bg-[#2a2018] border border-stone-800 p-6 clip-organic space-y-3 box-glow-gold"
                   style={{ transform: "translateZ(30px)", transformStyle: "preserve-3d" }}
                 >
                   <div className="flex items-center gap-3" style={{ transform: "translateZ(40px)" }}>
-                    <div className="p-2 bg-[#00f0ff]/10 text-[#00f0ff] border border-[#00f0ff]/30">
+                    <div className="p-2 bg-[#d4a574]/10 text-[#d4a574] border border-[#d4a574]/30 rounded-lg">
                       <Eye className="w-5 h-5" />
                     </div>
-                    <h3 className="font-mono text-xl font-bold text-white uppercase">
+                    <h3 className="font-serif text-xl font-bold text-[#f5efe6] uppercase">
                       VISION
                     </h3>
                   </div>
-                  <p className="text-sm text-zinc-300 font-sans leading-relaxed">
+                  <p className="text-sm text-stone-300 font-sans leading-relaxed">
                     Create intelligent systems that expand what people and machines can accomplish.
                   </p>
                 </div>
@@ -96,7 +96,7 @@ export const AboutPreview: React.FC = () => {
         </div>
 
         {/* Tech Stats Bar */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 pt-12 border-t border-zinc-900 text-center">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 pt-12 border-t border-stone-900 text-center">
           {[
             { val: "6+", label: "Deployed Systems" },
             { val: "100%", label: "In-House R&D" },
@@ -111,10 +111,10 @@ export const AboutPreview: React.FC = () => {
               transition={{ delay: idx * 0.1 }}
               className="space-y-1 group cursor-default"
             >
-              <span className="text-3xl sm:text-4xl font-mono font-bold text-[#00f0ff] group-hover:glow-cyan transition-all">
+              <span className="text-3xl sm:text-4xl font-serif font-bold text-[#d4a574] group-hover:glow-gold transition-all">
                 {stat.val}
               </span>
-              <span className="block text-xs font-mono text-zinc-500 uppercase">{stat.label}</span>
+              <span className="block text-xs font-serif text-stone-500 uppercase">{stat.label}</span>
             </motion.div>
           ))}
         </div>

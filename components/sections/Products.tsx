@@ -55,20 +55,20 @@ export const productsData: ProductProps[] = [
 
 export const ProductsSection: React.FC = () => {
   return (
-    <section id="systems" className="relative py-24 px-4 sm:px-6 lg:px-8 bg-[#020305] border-t border-zinc-900">
+    <section id="systems" className="relative py-24 px-4 sm:px-6 lg:px-8 bg-[#1a1410] border-t border-stone-900">
       <div className="max-w-7xl mx-auto space-y-16">
         
         {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 border-b border-zinc-900">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 border-b border-stone-900">
           <div className="space-y-4 max-w-2xl">
             <SectionLabel number="02" title="SYSTEMS" statusDot />
-            <h2 className="text-4xl sm:text-6xl font-black font-mono tracking-tight text-white uppercase leading-none">
+            <h2 className="text-4xl sm:text-6xl font-black font-serif tracking-tight text-[#f5efe6] uppercase leading-none">
               AERA <br />
-              <span className="text-[#00f0ff] glow-cyan">SYSTEMS.</span>
+              <span className="text-[#d4a574] glow-gold">SYSTEMS.</span>
             </h2>
           </div>
 
-          <p className="text-zinc-400 max-w-md font-sans text-sm sm:text-base leading-relaxed">
+          <p className="text-stone-400 max-w-md font-sans text-sm sm:text-base leading-relaxed">
             Purpose-built technology applications solving real-world challenges across healthcare, robotics, emergency response, and workspace intelligence.
           </p>
         </div>

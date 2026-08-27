@@ -23,18 +23,18 @@ export const Intro: React.FC<{ onDone?: () => void }> = ({ onDone }) => {
     <AnimatePresence>
       {!hidden && (
         <motion.div
-          className="fixed inset-0 z-[100] bg-black flex items-center justify-center overflow-hidden"
+          className="fixed inset-0 z-[100] bg-[#1a1410] flex items-center justify-center overflow-hidden"
           exit={{ opacity: 0 }}
           transition={{ duration: 0.6, ease: "easeInOut" }}
         >
-          {/* Grid background */}
-          <div className="absolute inset-0 hud-grid opacity-20" />
+          {/* Canvas texture background */}
+          <div className="absolute inset-0 canvas-texture opacity-30" />
 
           {/* Expanding rings */}
           {[0, 1, 2].map((i) => (
             <motion.div
               key={i}
-              className="absolute rounded-full border border-[#00f0ff]/30"
+              className="absolute rounded-full border border-[#d4a574]/30"
               initial={{ width: 0, height: 0, opacity: 0.6 }}
               animate={
                 stage >= 1
@@ -48,12 +48,12 @@ export const Intro: React.FC<{ onDone?: () => void }> = ({ onDone }) => {
           {/* Center content */}
           <div className="relative z-10 flex flex-col items-center gap-6">
             {/* Boot text lines */}
-            <div className="font-mono text-[10px] sm:text-xs text-[#00f0ff]/70 space-y-1 h-20 text-center">
+            <div className="font-serif text-[10px] sm:text-xs text-[#d4a574]/70 space-y-1 h-20 text-center">
               {[
-                { t: "> INITIALIZING AERA CORE...", s: 0 },
-                { t: "> LOADING NEURAL MATRICES...", s: 1 },
-                { t: "> CALIBRATING SPATIAL SENSORS...", s: 2 },
-                { t: "> SYSTEM ONLINE.", s: 3 },
+                { t: "✦ AWAKENING THE STUDIO...", s: 0 },
+                { t: "✦ GATHERING INSPIRATION...", s: 1 },
+                { t: "✦ MIXING THE PALETTE...", s: 2 },
+                { t: "✦ READY.", s: 3 },
               ].map((line, i) => (
                 <motion.p
                   key={i}
@@ -77,10 +77,10 @@ export const Intro: React.FC<{ onDone?: () => void }> = ({ onDone }) => {
               transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
               className="relative"
             >
-              <span className="font-mono text-6xl sm:text-8xl font-black tracking-tighter text-white">
+              <span className="font-serif text-6xl sm:text-8xl font-black tracking-tighter text-[#f5efe6]">
                 AERA
                 <motion.span
-                  className="text-[#00f0ff]"
+                  className="text-[#d4a574]"
                   animate={{ opacity: [1, 0.3, 1] }}
                   transition={{ duration: 1.2, repeat: Infinity }}
                 >
@@ -89,7 +89,7 @@ export const Intro: React.FC<{ onDone?: () => void }> = ({ onDone }) => {
               </span>
               {/* Underline sweep */}
               <motion.div
-                className="absolute -bottom-2 left-0 h-[3px] bg-gradient-to-r from-[#00f0ff] via-[#00f0ff]/60 to-transparent"
+                className="absolute -bottom-2 left-0 h-[3px] bg-gradient-to-r from-[#d4a574] via-[#d4a574]/60 to-transparent"
                 initial={{ width: 0 }}
                 animate={stage >= 3 ? { width: "100%" } : { width: 0 }}
                 transition={{ duration: 0.7, ease: "easeOut" }}
@@ -97,9 +97,9 @@ export const Intro: React.FC<{ onDone?: () => void }> = ({ onDone }) => {
             </motion.div>
 
             {/* Progress bar */}
-            <div className="w-56 sm:w-72 h-[2px] bg-zinc-900 overflow-hidden">
+            <div className="w-56 sm:w-72 h-[2px] bg-stone-900 overflow-hidden">
               <motion.div
-                className="h-full bg-[#00f0ff] shadow-[0_0_10px_#00f0ff]"
+                className="h-full bg-[#d4a574] shadow-[0_0_10px_#d4a574]"
                 initial={{ width: "0%" }}
                 animate={{ width: stage >= 4 ? "100%" : `${stage * 25}%` }}
                 transition={{ duration: 0.5 }}
@@ -109,17 +109,17 @@ export const Intro: React.FC<{ onDone?: () => void }> = ({ onDone }) => {
             <motion.span
               initial={{ opacity: 0 }}
               animate={stage >= 4 ? { opacity: 1 } : {}}
-              className="font-mono text-[10px] text-zinc-500 tracking-widest uppercase"
+              className="font-serif text-[10px] text-stone-500 tracking-widest uppercase"
             >
-              ENGINEERING INTELLIGENCE
+              Engineering Intelligence
             </motion.span>
           </div>
 
-          {/* Corner reticles */}
-          {["┌", "┐", "└", "┘"].map((c, i) => (
+          {/* Corner flourishes */}
+          {["✦", "✦", "✦", "✦"].map((c, i) => (
             <span
               key={i}
-              className="absolute text-[#00f0ff]/40 font-mono text-lg"
+              className="absolute text-[#d4a574]/40 font-serif text-lg"
               style={{
                 top: i < 2 ? 16 : undefined,
                 bottom: i >= 2 ? 16 : undefined,
