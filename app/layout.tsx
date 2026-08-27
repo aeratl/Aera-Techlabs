@@ -36,10 +36,14 @@ export const metadata: Metadata = {
     "the Aera",
     "Aera Techlabs",
     "Aera Tech Labs",
+    "Aera TechLabs",
     "Aera Systems",
     "theaera.in",
     "theaera",
     "Aeira AI",
+    "Aera Drape",
+    "AI virtual trial room",
+    "body scan AI",
     "Aera Respiratory Sensor",
     "Aera LifeGuard",
     "Aera Vea",
@@ -51,25 +55,39 @@ export const metadata: Metadata = {
     "Hiba K V",
   ],
   authors: [{ name: "Aera TechLabs", url: "https://theaera.in" }],
-  creator: "Aera",
-  publisher: "Aera",
+  creator: "Aera TechLabs",
+  publisher: "Aera TechLabs",
   alternates: {
     canonical: "https://theaera.in",
+  },
+  icons: {
+    icon: "/aera_logo.jpeg",
+    shortcut: "/aera_logo.jpeg",
+    apple: "/aera_logo.jpeg",
   },
   openGraph: {
     title: "Aera | Aera TechLabs — Engineering Intelligent Systems",
     description:
       "Aera develops intelligent software, autonomous systems, robotics, and next-generation engineering technologies.",
     url: "https://theaera.in",
-    siteName: "Aera",
+    siteName: "Aera TechLabs",
     locale: "en_US",
     type: "website",
+    images: [
+      {
+        url: "https://theaera.in/aera_logo.jpeg",
+        width: 512,
+        height: 512,
+        alt: "Aera TechLabs logo",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Aera | Aera TechLabs — Engineering Intelligent Systems",
     description:
       "Aera develops intelligent software, autonomous systems, robotics, and next-generation engineering technologies.",
+    images: ["https://theaera.in/aera_logo.jpeg"],
   },
   robots: {
     index: true,
@@ -93,7 +111,7 @@ const jsonLd = {
       name: "Aera",
       alternateName: ["Aera TechLabs", "Aera Systems", "Aera Tech Labs", "The Aera"],
       url: "https://theaera.in",
-      logo: "https://theaera.in/favicon.ico",
+      logo: "https://theaera.in/aera_logo.jpeg",
       description:
         "Aera (Aera TechLabs) develops intelligent software, autonomous systems, robotics and next-generation engineering technologies.",
       founder: {
