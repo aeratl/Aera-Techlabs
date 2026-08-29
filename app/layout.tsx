@@ -62,9 +62,17 @@ export const metadata: Metadata = {
     canonical: "https://theaera.in",
   },
   icons: {
-    icon: "/aera_logo.jpeg",
-    shortcut: "/aera_logo.jpeg",
-    apple: "/aera_logo.jpeg",
+    icon: [
+      { url: "/favicon-16x16.png", sizes: "16x16", type: "image/png" },
+      { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+      { url: "/favicon.ico", sizes: "any" },
+    ],
+    apple: [
+      { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
+    ],
+    other: [
+      { rel: "icon", url: "/icon-512.png", sizes: "512x512", type: "image/png" },
+    ],
   },
   verification: {
     google: "REPLACE_WITH_GOOGLE_VERIFICATION_CODE",
@@ -82,7 +90,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "https://theaera.in/aera_logo.jpeg",
+        url: "https://theaera.in/icon-512.png",
         width: 512,
         height: 512,
         alt: "Aera TechLabs logo",
@@ -94,7 +102,7 @@ export const metadata: Metadata = {
     title: "Aera | Aera TechLabs - Engineering Intelligent Systems",
     description:
       "Aera develops intelligent software, autonomous systems, robotics, and next-generation engineering technologies.",
-    images: ["https://theaera.in/aera_logo.jpeg"],
+    images: ["https://theaera.in/icon-512.png"],
   },
   robots: {
     index: true,
@@ -118,7 +126,7 @@ const jsonLd = {
       name: "Aera",
       alternateName: ["Aera TechLabs", "Aera Systems", "Aera Tech Labs", "The Aera"],
       url: "https://theaera.in",
-      logo: "https://theaera.in/aera_logo.jpeg",
+      logo: "https://theaera.in/icon-512.png",
       description:
         "Aera (Aera TechLabs) develops intelligent software, autonomous systems, robotics and next-generation engineering technologies.",
       founder: {
@@ -157,6 +165,10 @@ export default function RootLayout({
       className={`${playfairDisplay.variable} ${inter.variable} ${fraunces.variable} dark scroll-smooth`}
     >
       <head>
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+        <link rel="shortcut icon" href="/favicon.ico" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
