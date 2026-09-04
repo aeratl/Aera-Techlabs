@@ -75,19 +75,6 @@ export const ProductCard: React.FC<{ product: ProductProps; index?: number }> = 
               <p className="text-sm text-stone-400 leading-relaxed group-hover:text-stone-300 transition-colors font-inter">
                 {product.description}
               </p>
-
-              {product.specs && (
-                <div className="pt-2 flex flex-wrap gap-2">
-                  {product.specs.map((spec, i) => (
-                    <span
-                      key={i}
-                      className="text-[11px] font-inter text-stone-500 group-hover:text-stone-400 bg-black px-2 py-0.5 border border-white/10 rounded-full"
-                    >
-                      {spec}
-                    </span>
-                  ))}
-                </div>
-              )}
             </div>
 
             {/* Bottom Card Footer */}

@@ -131,17 +131,6 @@ export default function InnovationPage() {
                 <p className="text-sm text-stone-400 font-inter leading-relaxed">
                   {proj.desc}
                 </p>
-
-                <div className="space-y-1 pt-2">
-                  <span className="text-[11px] font-inter text-stone-500 block">Key specs:</span>
-                  <div className="flex flex-wrap gap-1.5">
-                    {proj.techSpecs.map((spec) => (
-                      <span key={spec} className="text-[10px] font-inter text-stone-400 bg-black px-2 py-0.5 border border-white/8 rounded-full">
-                        {spec}
-                      </span>
-                    ))}
-                  </div>
-                </div>
               </div>
 
               <div className="pt-4 border-t border-white/10 flex items-center justify-end text-xs font-inter">

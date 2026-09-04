@@ -230,23 +230,6 @@ export const AeraCore: React.FC = () => {
                 <p className="text-sm text-stone-300 font-inter leading-relaxed">
                   {activeSubsystem.description}
                 </p>
-
-                <div className="space-y-3 pt-2">
-                  <span className="text-xs font-inter text-stone-500 uppercase tracking-wider block">
-                    Specs
-                  </span>
-                  {activeSubsystem.metrics.map((metric, idx) => (
-                    <div
-                      key={idx}
-                      className="flex items-center justify-between p-3 bg-black border border-white/8 font-inter text-xs text-stone-300 rounded-lg"
-                    >
-                      <span>{metric.split(":")[0]}</span>
-                      <span className="text-white font-bold">
-                        {metric.split(":")[1]}
-                      </span>
-                    </div>
-                  ))}
-                </div>
               </motion.div>
             </AnimatePresence>
           </div>

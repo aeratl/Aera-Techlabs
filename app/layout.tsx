@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { Playfair_Display, Inter, Fraunces } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/navigation/Navbar";
@@ -136,10 +136,14 @@ const jsonLd = {
       },
       contactPoint: {
         "@type": "ContactPoint",
-        email: "aeratl.team@gmail.com",
+        email: "aera.team@gmail.com",
         contactType: "Customer Support",
       },
-      sameAs: ["https://github.com/aeratl"],
+      sameAs: [
+        "https://github.com/aeratl",
+        "https://www.instagram.com/theaera.in",
+        "https://www.linkedin.com/company/aera-techlabs/",
+      ],
     },
     {
       "@type": "WebSite",

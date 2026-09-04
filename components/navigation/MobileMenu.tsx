@@ -3,8 +3,9 @@
 import React from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Mail } from "lucide-react";
 import { NeonButton } from "../ui/NeonButton";
+import { InstagramIcon, LinkedInIcon } from "../ui/SocialIcons";
 
 interface MobileMenuProps {
   isOpen: boolean;
@@ -56,10 +57,38 @@ export const MobileMenu: React.FC<MobileMenuProps> = ({
         })}
       </nav>
 
-      <div className="pt-6 border-t border-white/10">
+      <div className="pt-6 border-t border-white/10 space-y-4">
         <NeonButton href="/contact" onClick={onClose} className="w-full">
           Contact →
         </NeonButton>
+
+        <div className="flex items-center justify-center gap-4 pt-1">
+          <a
+            href="https://www.instagram.com/theaera.in"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+            className="w-10 h-10 rounded-xl bg-neutral-950 border border-white/10 flex items-center justify-center text-stone-400 hover:text-white hover:border-white/30 transition-colors"
+          >
+            <InstagramIcon className="w-4 h-4" />
+          </a>
+          <a
+            href="https://www.linkedin.com/company/aera-techlabs/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+            className="w-10 h-10 rounded-xl bg-neutral-950 border border-white/10 flex items-center justify-center text-stone-400 hover:text-white hover:border-white/30 transition-colors"
+          >
+            <LinkedInIcon className="w-4 h-4" />
+          </a>
+          <a
+            href="mailto:aera.team@gmail.com"
+            aria-label="Email"
+            className="w-10 h-10 rounded-xl bg-neutral-950 border border-white/10 flex items-center justify-center text-stone-400 hover:text-white hover:border-white/30 transition-colors"
+          >
+            <Mail className="w-4 h-4" />
+          </a>
+        </div>
       </div>
     </motion.div>
   );
